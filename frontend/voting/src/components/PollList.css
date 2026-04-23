@@ -1,0 +1,12 @@
+.list-container {
+  margin-top: 20px;
+}
+
+.list-title {
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.empty-text {
+  color: gray;
+}
